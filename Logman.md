@@ -1,5 +1,3 @@
-# Logman
-
 Here you'll learn most things about how to use the Logman.
 
 ## Common usage
